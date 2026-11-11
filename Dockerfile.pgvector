@@ -1,0 +1,7 @@
+# Fallback when Docker Hub's pgvector image cannot be pulled (auth.docker.io 502):
+# official PostgreSQL 17 (through Google's Docker Hub mirror) + the pgvector package.
+#   docker build -t pgvector/pgvector:pg17 -f Dockerfile.pgvector .
+FROM mirror.gcr.io/library/postgres:17
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends postgresql-17-pgvector \
+ && rm -rf /var/lib/apt/lists/*
