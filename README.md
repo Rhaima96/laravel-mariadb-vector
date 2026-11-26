@@ -159,7 +159,7 @@ The pgvector runs need the `pdo_pgsql` PHP extension.
 What these commands showed on one laptop (MariaDB 12.3.3, pgvector 0.8.7, 50,000 passages of mostly
 PHP code and Markdown, 768 dimensions, `nomic-embed-text`, one client, two runs at most):
 
-- **`M` matters more than anything else.** At MariaDB's default search effort, recall@10 was 83 to 86%
+- **`M` matters more than anything else.** At MariaDB's default search effort, recall@10 was 82 to 86%
   with the default `M=6` (the value `vectorIndex()` uses) and 99 to 100% with `M=16`, at about the same
   query time (2 to 3 ms). The `M=16` index took about 3 to 4 times longer to build.
 - **With the text form Laravel sends, MariaDB and pgvector were similar** (about 3 ms at around 99% recall).
