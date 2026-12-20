@@ -21,7 +21,7 @@ an agent to answer from.
 
 ## Requirements
 
-- PHP 8.3+, MariaDB 11.7 or later (11.8 LTS or 12.3 LTS recommended)
+- PHP 8.4+, MariaDB 11.7 or later (11.8 LTS or 12.3 LTS recommended)
 - An OpenAI API key, or any other embedding provider the AI SDK supports
 
 ## Setup
